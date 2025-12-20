@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+/* Reset e Configurações Base */
+* {
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #ffffff;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* Fundo de Galáxia */
+    background-color: #0b0d17;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('../img/espaco-background.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* Container Principal (Efeito Glassmorphism) */
+.inicio, .perguntas, .resultado {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 40px;
+    width: 90%;
+    max-width: 700px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.8);
+    margin: 20px;
+}
+
+/* Tipografia */
+.tituloQuiz, .bemvindo {
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    background: linear-gradient(to right, #fff, #a29bfe);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 30px;
+}
+
+.tituloQuiz { font-size: 2.5rem; }
+
+/* Inputs e Formulários */
+.labelInicio {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 300;
+    color: #d1d1d1;
+}
+
+.inputUsuario {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 15px 20px;
+    border-radius: 12px;
+    color: white;
+    font-size: 1.1rem;
+    outline: none;
+    margin-bottom: 20px;
+}
+
+.inputUsuario:focus {
+    border-color: #6c5ce7;
+    background: rgba(255, 255, 255, 0.15);
+    box-shadow: 0 0 15px rgba(108, 92, 231, 0.3);
+}
+
+/* Botões Estilizados */
+.btnIniciar, .btnFinalizar, .btnRefazer {
+    width: 100%;
+    padding: 18px;
+    border: none;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 1.2rem;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    background: linear-gradient(135deg, #6c5ce7 0%, #a29bfe 100%);
+    color: white;
+    box-shadow: 0 4px 15px rgba(108, 92, 231, 0.4);
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+}
+
+.btnIniciar:hover, .btnFinalizar:hover, .btnRefazer:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(108, 92, 231, 0.6);
+    filter: brightness(1.1);
+}
+
+/* Listagem de Perguntas e Opções */
+.perguntas label {
+    display: block;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 10px;
+    cursor: pointer;
+    border: 1px solid transparent;
+}
+
+.perguntas label:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+.perguntas input[type="radio"] {
+    margin-right: 15px;
+    accent-color: #a29bfe; /* Cor da bolinha do radio */
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: linear-gradient(to right, transparent, rgba(255,255,255,0.2), transparent);
+    margin: 30px 0;
+}
+
+/* Resultado */
+.resultado {
+    text-align: center;
+    gap: 20px;
+}
+
+.resultado p {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+    .tituloQuiz { font-size: 1.8rem; }
+    .inicio, .perguntas, .resultado { padding: 25px; }
+}
