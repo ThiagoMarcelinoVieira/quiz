@@ -12,7 +12,7 @@ Backend: PHP para o processamento das respostas e lógica de pontuação.
 
 Frontend: HTML5 para estruturação e CSS3 para o design visual avançado.
 
-Hospedagem: NENHUMA
+Hospedagem: InfinityFree
 
 🧠 O que Aprendi
 Desenvolver este quiz me permitiu aprofundar em: Lógica de Sessão: Como manter e transportar dados (como o nome do usuário e pontos) entre diferentes páginas do sistema. Estilização Moderna: Aplicação de conceitos de design atuais para criar uma interface atraente e intuitiva para o usuário. Estruturação de Dados: Organização de perguntas e alternativas de forma que o backend consiga validar a opção correta com eficiência.
